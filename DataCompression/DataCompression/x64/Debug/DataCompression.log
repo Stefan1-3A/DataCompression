@@ -1,0 +1,4 @@
+﻿  mpi.cpp
+C:\Users\student_dcti\Desktop\apd\DataCompression\DataCompression\mpi.cpp(92,31): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\student_dcti\Desktop\apd\DataCompression\DataCompression\mpi.cpp(128,53): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  DataCompression.vcxproj -> C:\Users\student_dcti\Desktop\apd\DataCompression\x64\Debug\DataCompression.exe
